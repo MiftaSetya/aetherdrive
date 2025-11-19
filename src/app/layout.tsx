@@ -1,16 +1,24 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Krona_One, Poppins, Zen_Dots } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const poppins = Poppins({
   subsets: ["latin"],
-});
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+  variable: "--font-poppins"
+})
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const krona = Krona_One({
   subsets: ["latin"],
-});
+  weight: ["400"],
+  variable: "--font-krona"
+})
+
+const zen_dots = Zen_Dots({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-zen-dots"
+})
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -23,9 +31,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="scroll-smooth">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${poppins.variable} ${krona.variable} ${zen_dots.variable} antialiased`}
       >
         {children}
       </body>
