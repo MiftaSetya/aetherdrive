@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function DetailPage() {
   return (
     <div className="flex py-4 px-5 bg-black h-screen gap-8">
-      <div className="flex flex-col w-[2500px] text-white">
+      <div className="flex flex-col w-[2500px] h-full text-white">
         <div className="flex items-center gap-3">
           <Link href={"/"}>
             <Image
@@ -20,8 +20,8 @@ export default function DetailPage() {
           </span>
         </div>
 
-        <div className="flex flex-col gap-8 mt-4">
-          <div className="flex flex-col w-full h-[465px] bg-white/5 border border-white/10 backdrop-blur-sm rounded-2xl p-4 shadow-xl justify-between">
+        <div className="flex flex-col h-full gap-8 mt-4">
+          <div className="flex flex-col w-full h-[410px] bg-white/5 border border-white/10 backdrop-blur-sm rounded-2xl p-4 shadow-xl justify-between">
             <div className="flex justify-end w-full gap-3">
               <div className="flex gap-1 font-semibold text-gray-700 py-1 px-3 bg-white rounded-full shadow">
                 <Image
@@ -60,7 +60,7 @@ export default function DetailPage() {
               width={100}
               height={100}
               alt="car"
-              className="w-full drop-shadow-xl"
+              className="w-full p-10 -mt-10 drop-shadow-xl"
             />
           </div>
 

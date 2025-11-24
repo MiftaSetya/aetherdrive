@@ -1,10 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import CarCarousel from "./components/CarCarousel";
 import Footer from "./components/Footer";
+import Navbar from "./components/Navbar";
 
 export default function Home() {
   const router = useRouter();
@@ -15,16 +15,7 @@ export default function Home() {
 
   return (
     <div className="bg-black text-white">
-      <nav className="flex justify-between items-center sticky top-0 z-50 bg-black/80 backdrop-blur-md py-4 px-10">
-        <span className="font-bold text-2xl">Aetherdrive.</span>
-        <div className="flex gap-4">
-          <Link href={"#home"}>Home</Link>
-          <Link href={"#about"}>About</Link>
-          <Link href={"#inventory"}>Inventory</Link>
-          <Link href={"#services"}>Services</Link>
-          <Link href={"#contact"}>Contact</Link>
-        </div>
-      </nav>
+      <Navbar/>
       <section
         id="home"
         className="flex flex-col justify-between w-full h-screen py-15 px-10 bg-[url('/assets/car-home.svg')] bg-cover bg-center scroll-mt-[15px]"
@@ -93,7 +84,7 @@ export default function Home() {
           />
         </div>
         <div className="flex mt-10 gap-14 h-full">
-          <div className="w-full">
+          <div className="w-full pr-10">
             <span className="font-bold font-krona text-5xl">What We Offer</span>
             <p className="my-8">
               Get the best value for your vehicle with our transparent and

@@ -17,7 +17,7 @@ export default function CarCarousel() {
       fuel: "Pertamax Turbo",
       type: "Manual",
       seats: "2 Seats",
-      price: "Rp 20.000.000",
+      price: "Rp 980.000.000",
     },
     {
       id: 2,
@@ -27,7 +27,7 @@ export default function CarCarousel() {
       fuel: "Pertamax Turbo",
       type: "Manual",
       seats: "2 Seats",
-      price: "Rp 15.000.000",
+      price: "Rp 900.000.000",
     },
     {
       id: 3,
@@ -37,7 +37,7 @@ export default function CarCarousel() {
       fuel: "Pertamax Turbo",
       type: "Manual",
       seats: "2 Seats",
-      price: "Rp 8.000.000",
+      price: "Rp 850.000.000",
     },
     {
       id: 4,
@@ -47,17 +47,17 @@ export default function CarCarousel() {
       fuel: "Pertamax Turbo",
       type: "Manual",
       seats: "2 Seats",
-      price: "Rp 8.000.000",
+      price: "Rp 870.000.000",
     },
     {
       id: 5,
-      name: "TESLA X",
+      name: "TESLA Y",
       img: "assets/cars/tesla-x.svg",
       location: "Surabaya, Jawa Timur",
-      fuel: "Pertamax Turbo",
-      type: "Manual",
-      seats: "2 Seats",
-      price: "Rp 8.000.000",
+      fuel: "Battery",
+      type: "Automatic",
+      seats: "4 Seats",
+      price: "Rp 950.000.000",
     },
   ];
 
